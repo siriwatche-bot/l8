@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}ICT12367 SPU{% endblock %}</title>
+    <style>
+        /* ตั้งค่าพื้นฐาน */
+        body { font-family: 'Arial', sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        
+        /* Navbar สีดำด้านบน */
+        nav { background-color: #333; color: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; }
+        nav .logo { font-weight: bold; font-size: 1.2rem; }
+        nav ul { list-style: none; margin: 0; padding: 0; display: flex; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 0.9rem; }
+        nav ul li a:hover { text-decoration: underline; }
+
+        /* แถบสีเทาขนาดใหญ่ (Hero Section) */
+        .hero { background-color: #444; color: white; padding: 60px 20px; text-align: center; }
+        .hero h1 { margin: 0; font-size: 1.8rem; }
+
+        /* ส่วนเนื้อหาที่จะเปลี่ยนไปตามแต่ละหน้า */
+        .main-content { max-width: 1000px; margin: 20px auto; background: white; padding: 30px; min-height: 400px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+
+        /* Footer สีดำด้านล่าง */
+        footer { background-color: #333; color: white; text-align: center; padding: 15px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ICT12367 SPU</div>
+        <ul>
+            <li><a href="/">หน้าแรก</a></li>
+            <li><a href="/form">ลงทะเบียน</a></li>
+            <li><a href="/about">เกี่ยวกับเรา</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>ยินดีต้อนรับสู่เว็บไซต์ของรายวิชา ICT12367</h1>
+    </div>
+
+    <div class="main-content">
+        {% block content %}
+        {% endblock %}
+    </div>
+
+    <footer>
+        © 2024 ICT12367 SPU | Information Technology | Computer Science
+    </footer>
+
+</body>
+</html>
